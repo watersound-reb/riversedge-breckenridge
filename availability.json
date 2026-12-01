@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-29T00:00:00",
+  "last_updated": "2026-12-01T00:00:00",
   "season": {
-    "title": "Fall Season Availability",
-    "subtitle": "Experience Peak Foliage",
-    "theme": "fall"
+    "title": "Ski Season Availability",
+    "subtitle": "Book Your Mountain Getaway",
+    "theme": "ski"
   },
   "availability": [
     {
@@ -20,9 +20,9 @@
     },
     {
       "title": "May Week",
-      "dates": "May 23\u201328, 2027",
+      "dates": "May 23\u201330, 2027",
       "description": "The best of both seasons as the mountain transitions",
-      "nights": 5
+      "nights": 7
     }
   ],
   "meta": {
