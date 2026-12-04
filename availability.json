@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T00:00:00",
+  "last_updated": "2026-12-04T00:00:00",
   "season": {
     "title": "Ski Season Availability",
     "subtitle": "Book Your Mountain Getaway",
@@ -8,9 +8,9 @@
   "availability": [
     {
       "title": "Early December",
-      "dates": "December 4, 2026 \u2013 January 2, 2027",
-      "description": "World-class skiing with easy access to all five peaks",
-      "nights": 29
+      "dates": "December 5, 2026 \u2013 January 2, 2027",
+      "description": "Perfect powder days and cozy evenings by the fireplace",
+      "nights": 28
     },
     {
       "title": "Late January",
