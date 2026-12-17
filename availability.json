@@ -1,30 +1,11 @@
 {
-  "last_updated": "2026-12-16T00:00:00",
+  "last_updated": "2026-12-17T00:00:00",
   "season": {
     "title": "Ski Season Availability",
     "subtitle": "Book Your Mountain Getaway",
     "theme": "ski"
   },
-  "availability": [
-    {
-      "title": "Late December",
-      "dates": "December 17, 2026 \u2013 January 2, 2027",
-      "description": "Perfect powder days and cozy evenings by the fireplace",
-      "nights": 16
-    },
-    {
-      "title": "Late January",
-      "dates": "January 18 \u2013 March 1, 2027",
-      "description": "Prime ski season with exceptional powder conditions and stunning mountain views",
-      "nights": 42
-    },
-    {
-      "title": "May Week",
-      "dates": "May 23 \u2013 June 1, 2027",
-      "description": "The best of both seasons as the mountain transitions",
-      "nights": 9
-    }
-  ],
+  "availability": [],
   "meta": {
     "listing_id": "1286116063774289661",
     "airbnb_url": "https://www.airbnb.com/rooms/1286116063774289661"
